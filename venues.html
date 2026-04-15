@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Venues - Krushnpingaksh</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="internal-page light-nav page-venues">
+
+    <nav id="main-nav">
+        <div class="nav-inner">
+            <ul class="nav-links nav-left">
+                <li><a href="index.html" data-key="nav_home">Home</a></li>
+                <li><a href="about.html" data-key="nav_about">About</a></li>
+                <li><a href="venues.html" data-key="nav_venues">Venues</a></li>
+            </ul>
+            <div class="nav-center"><a href="index.html"><img src="assets/T logo.png" alt="Logo" class="logo"></a></div>
+            <ul class="nav-links nav-right">
+                <li><a href="gallery.html" data-key="nav_gallery">Gallery</a></li>
+                <li><a href="contact.html" data-key="nav_contact">Contact</a></li>
+                <li class="lang-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="mr">&#2350;&#2352;&#2366;&#2336;&#2368;</button>
+                    <span class="lang-sep">|</span>
+                    <button class="lang-btn" data-lang="hi">&#2361;&#2367;&#2306;&#2342;&#2368;</button>
+                </li>
+            </ul>
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+            <ul class="menu" id="mobile-menu">
+                <li><a href="index.html" data-key="nav_home">Home</a></li>
+                <li><a href="about.html" data-key="nav_about">About</a></li>
+                <li><a href="venues.html" data-key="nav_venues">Venues</a></li>
+                <li><a href="gallery.html" data-key="nav_gallery">Gallery</a></li>
+                <li><a href="contact.html" data-key="nav_contact">Contact</a></li>
+                <li class="mobile-lang">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="mr">&#2350;&#2352;&#2366;&#2336;&#2368;</button>
+                    <button class="lang-btn" data-lang="hi">&#2361;&#2367;&#2306;&#2342;&#2368;</button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <div class="page-header-shell">
+            <div class="page-header-kicker">Krushnpingaksh</div>
+            <div class="page-header-ornament" aria-hidden="true">
+                <svg viewBox="0 0 240 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 22H96" />
+                    <path d="M144 22H234" />
+                    <path d="M120 6L134 22L120 38L106 22L120 6Z" />
+                    <circle cx="120" cy="22" r="4" />
+                </svg>
+            </div>
+            <h1 data-key="vp_hero_title">Our Venues</h1>
+            <p data-key="vp_hero_sub">Four distinct settings for grand weddings, intimate family events, receptions, and premium social celebrations.</p>
+        </div>
+    </section>
+
+    <div class="inner-content inner-content-wide">
+        <section class="page-section venues-intro fade-in-up">
+            <div class="venues-intro-panel">
+                <span class="venues-intro-kicker" data-key="vp_intro_kicker">Venue Selection</span>
+                <h2 data-key="vp_intro_heading">Choose the setting that fits your guest count and celebration style.</h2>
+                <p data-key="vp_intro_copy">From expansive premium lawns to a heritage-inspired wada and a hilltop celebration space, each venue at Krushnpingaksh offers a different atmosphere while keeping the same premium event experience.</p>
+            </div>
+        </section>
+
+        <div class="venues-grid">
+            <a href="venue-palace.html" class="venue-card">
+                <div class="venue-card-media">
+                    <img src="assets/palace.jpg" alt="Krushnpingaksh Palace">
+                    <span class="venue-card-tag" data-key="vp_tag_royal">Royal Venue</span>
+                </div>
+                <div class="venue-card-body">
+                    <div class="venue-card-meta">
+                        <h3 data-key="venue_palace_title">Krushnpingaksh Palace</h3>
+                        <span class="venue-card-code">01</span>
+                    </div>
+                    <p data-key="vc_palace_desc">A grand-format venue for weddings and large celebrations with seating for 1000 to 1500 guests and floating capacity up to 1500.</p>
+                    <div class="venue-card-facts">
+                        <span data-key="vp_fact_palace_1">Seating 1000-1500</span>
+                        <span data-key="vp_fact_palace_2">Floating 1500</span>
+                        <span data-key="vp_fact_palace_3">Grand Celebrations</span>
+                    </div>
+                </div>
+            </a>
+            <a href="venue-wada.html" class="venue-card">
+                <div class="venue-card-media">
+                    <img src="assets/Wada.jpg" alt="Krushnpingaksh Wada">
+                    <span class="venue-card-tag" data-key="vp_tag_heritage">Heritage Venue</span>
+                </div>
+                <div class="venue-card-body">
+                    <div class="venue-card-meta">
+                        <h3 data-key="venue_wada_title">Krushnpingaksh Wada</h3>
+                        <span class="venue-card-code">02</span>
+                    </div>
+                    <p data-key="vc_wada_desc">A heritage-inspired venue for birthdays, baby showers, traditional photoshoots, and intimate ceremonies with seating for 300 guests and floating capacity up to 450.</p>
+                    <div class="venue-card-facts">
+                        <span data-key="vp_fact_wada_1">Seating 300</span>
+                        <span data-key="vp_fact_wada_2">Floating 450</span>
+                        <span data-key="vp_fact_wada_3">Intimate Functions</span>
+                    </div>
+                </div>
+            </a>
+            <a href="venue-lawns.html" class="venue-card">
+                <div class="venue-card-media">
+                    <img src="assets/lawns.jpg" alt="Krushnpingaksh Premium Lawns">
+                    <span class="venue-card-tag" data-key="vp_tag_premium">Premium Venue</span>
+                </div>
+                <div class="venue-card-body">
+                    <div class="venue-card-meta">
+                        <h3 data-key="venue_lawns_title">Krushnpingaksh Premium Lawns</h3>
+                        <span class="venue-card-code">03</span>
+                    </div>
+                    <p data-key="vc_lawns_desc">An open-air venue for grand weddings, receptions, and large-format events with seating for 1000 to 1500 guests and floating capacity up to 1500.</p>
+                    <div class="venue-card-facts">
+                        <span data-key="vp_fact_lawns_1">Seating 1000-1500</span>
+                        <span data-key="vp_fact_lawns_2">Floating 1500</span>
+                        <span data-key="vp_fact_lawns_3">Open-Air Format</span>
+                    </div>
+                </div>
+            </a>
+            <a href="venue-hills.html" class="venue-card">
+                <div class="venue-card-media">
+                    <img src="assets/Des.jpg" alt="Krushnpingaksh Hills">
+                    <span class="venue-card-tag" data-key="vp_tag_signature">Signature Venue</span>
+                </div>
+                <div class="venue-card-body">
+                    <div class="venue-card-meta">
+                        <h3 data-key="venue_hills_title">Krushnpingaksh Hills</h3>
+                        <span class="venue-card-code">04</span>
+                    </div>
+                    <p data-key="vc_hills_desc">A hilltop venue suited for destination weddings and limited-guest celebrations with seating for 500 guests and floating capacity up to 700.</p>
+                    <div class="venue-card-facts">
+                        <span data-key="vp_fact_hills_1">Seating 500</span>
+                        <span data-key="vp_fact_hills_2">Floating 700</span>
+                        <span data-key="vp_fact_hills_3">Hilltop Setting</span>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <section class="page-section fade-in-up">
+            <div class="venue-cta-panel venues-cta-panel">
+                <h3 data-key="vp_cta_heading">Need help choosing the right venue?</h3>
+                <p data-key="vp_cta_copy">Share your event type, expected guest count, and preferred celebration format. Our team will help you shortlist the venue that fits best.</p>
+                <div class="venue-cta-meta">
+                    <span><i class="fas fa-phone"></i> +91 98345 12757</span>
+                    <span><i class="fas fa-clock"></i> <span data-key="vp_cta_hours">Office hours available on contact page</span></span>
+                </div>
+                <div class="venue-actions">
+                    <a href="https://wa.me/message/BISZA2NUNL7FD1" class="btn-primary" target="_blank" rel="noopener noreferrer" data-key="vp_cta_plan">Plan your Event</a>
+                    <a href="contact.html" class="btn-gold" data-key="vp_cta_check">Check Availability</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand"><h2>Krushnpingaksh</h2><p data-key="footer_tagline">Luxury Venues &bull; Weddings &bull; Celebrations &bull; Social Gatherings</p></div>
+            <div class="footer-links">
+                <a href="index.html" data-key="nav_home">Home</a><a href="about.html" data-key="nav_about">About</a><a href="venues.html" data-key="nav_venues">Venues</a>
+                <a href="gallery.html" data-key="nav_gallery">Gallery</a><a href="contact.html" data-key="nav_contact">Contact</a><a href="policies.html" data-key="policies_btn_footer">Policies</a>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2025 Krushnpingaksh. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
